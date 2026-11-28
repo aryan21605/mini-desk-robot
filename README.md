@@ -88,7 +88,7 @@ All touch interactions on `GPIO 7` include a `3.5 s` post-touch proximity grace 
 
 ## Flashing with Arduino IDE
 
-1. Open [`firmware/mini_desk_robot/mini_desk_robot.ino`](firmware/mini_desk_robot/mini_desk_robot.ino) in **Arduino IDE**.
+1. Open [`firmware/mini_desk_robot.ino`](firmware/mini_desk_robot.ino) in **Arduino IDE** (let Arduino IDE create the enclosing sketch folder if prompted).
 2. Install the **esp32** board package by Espressif Systems and select **`ESP32C3 Dev Module`**.
 3. Set **Tools → USB CDC On Boot → `Enabled`** (for Serial output over native USB).
 4. Install these libraries via **Library Manager**:
@@ -107,8 +107,7 @@ mini-desk-robot/
 ├── LICENSE                                # MIT License
 ├── robot_front.jpg                        # Main hero photo
 ├── firmware/
-│   └── mini_desk_robot/
-│       └── mini_desk_robot.ino            # Final Arduino C++ firmware
+│   └── mini_desk_robot.ino                # Final Arduino C++ firmware
 ├── images/
 │   ├── back_servos.jpg                    # Rear pan-tilt servo assembly photo
 │   ├── demo.mp4                           # Demo video 1 of the robot in action
