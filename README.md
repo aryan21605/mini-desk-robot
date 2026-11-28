@@ -4,8 +4,9 @@ An autonomous, battery-powered interactive desktop companion robot built around 
 
 ![ESP32-C3 Mini Desk Robot](robot_front.jpg)
 
-> **Photos & Demo Video:** More build photos (side view, rear dual-servo mount, sad expression) and a live **demo video** are available in the [`images/`](images/) folder:
-> - [`images/demo.mp4`](images/demo.mp4) — Live action demo video
+> **Photos & Demo Videos:** More build photos (side view, rear dual-servo mount, sad expression) and live **demo videos** are available in the [`images/`](images/) folder:
+> - [`images/demo.mp4`](images/demo.mp4) — Live action demo video 1
+> - [`images/demo_2.mp4`](images/demo_2.mp4) — Live action demo video 2
 > - [`images/side_view.jpg`](images/side_view.jpg) — Side profile & pan/tilt assembly
 > - [`images/back_servos.jpg`](images/back_servos.jpg) — Rear 2-DOF SG90 gimbal & wiring
 > - [`images/sad_expression.jpg`](images/sad_expression.jpg) — Sad expression HUD (`29cm`, `89%` battery)
@@ -110,7 +111,8 @@ mini-desk-robot/
 │       └── mini_desk_robot.ino            # Final Arduino C++ firmware
 ├── images/
 │   ├── back_servos.jpg                    # Rear pan-tilt servo assembly photo
-│   ├── demo.mp4                           # Demo video of the robot in action
+│   ├── demo.mp4                           # Demo video 1 of the robot in action
+│   ├── demo_2.mp4                         # Demo video 2 of the robot in action
 │   ├── sad_expression.jpg                 # Sad face expression photo
 │   └── side_view.jpg                      # Side profile photo
 └── docs/
